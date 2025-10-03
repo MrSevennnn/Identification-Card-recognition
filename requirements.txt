@@ -1,0 +1,7 @@
+# Requirements cho chương trình nhận dạng CCCD
+easyocr>=1.7.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=9.5.0
+torch>=1.13.0
+torchvision>=0.14.0
